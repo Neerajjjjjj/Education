@@ -1,0 +1,139 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-section {
+  background: url('../Images/Background/h1_hero.png') no-repeat center center;
+  background-size: cover;
+  min-height: 110vh;
+  padding-bottom: 400px;
+  color: #fff;
+  overflow: hidden;
+  position: relative;
+}
+.hero-img {
+  max-width: 550px;
+  width: 100%;
+  height: auto;
+}
+.navbar a {
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  opacity: 0.85;
+}
+
+.features-section {
+  background: #fff;
+  margin-top: -90px; /* pulls into purple bg */
+  padding-top: 120px;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+}
+
+.feature-card {
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+}
+
+.feature-card img {
+  filter: brightness(0) saturate(100%) invert(35%) sepia(79%) saturate(625%) hue-rotate(215deg) brightness(94%) contrast(97%);
+}
+
+.icons {
+  width: 70px;
+  height: 70px;
+}
+
+
+.img-box {
+  width: 100%;
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-shadow: 1px 1px 3px black;
+  font-weight: bold;
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.img-box:hover {
+  transform: scale(1.05);
+}
+   
+.card-title a:hover {
+  text-decoration: underline;
+}
+
+.card .text-warning {
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+.h2class {
+  color: blueviolet;
+  font-weight: 550;
+}
+.learn-section {
+  background-color: #fff;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: #4338ca;
+  font-weight: 700;
+}
+
+.custom-checklist li {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+.play-btn {
+  background-color: #fbbf24; /* orange-ish */
+  color: white;
+  width: 64px;
+  height: 64px;
+  font-size: 2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.3s ease;
+}
+
+.play-btn:hover {
+  background-color: #f59e0b;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.5rem;
+  }
+}
+.text-primary {
+  color: #4338ca !important;
+}
+.text-purple {
+  color: #c084fc;
+}
+
+.footer-section ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-section a:hover {
+  opacity: 0.8;
+}
